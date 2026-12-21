@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;color:#1c3e35;background:#f5f7f3;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1060px,92%);margin:auto}
+header{background:white;border-bottom:1px solid #dfe6de}
+.bar,.brand,.hero,.row,.topics,.primary{display:flex;align-items:center;gap:10px}
+.bar,.hero,.primary{justify-content:space-between}
+.bar{height:74px}.brand{font-size:22px;letter-spacing:-.8px}
+.badge,.topics button{border-radius:24px;padding:7px 13px;font-size:14px;background:#e8f1e9;color:#235843}
+.hero{margin:36px auto 28px}.art{width:32%}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,5vw,54px);line-height:1.22;letter-spacing:-2px;margin:6px 0}
+h2{font-size:24px;letter-spacing:-.7px}small{font-size:12px;letter-spacing:1.5px;font-weight:700;color:#47715e}
+p{color:#576960;margin-top:5px}
+.grid{display:grid;grid-template-columns:1.42fr 1fr;gap:22px;align-items:start;padding-bottom:48px}
+.card,.hint{background:white;border:1px solid #dde4db;border-radius:20px;padding:28px;box-shadow:0 4px 12px #203b3005}
+.topics{flex-wrap:wrap;gap:7px;margin:20px 0}
+button,input,textarea,select{font:inherit;color:inherit;border:1px solid #cad6ce;border-radius:10px;background:white;padding:12px;width:100%}
+button{cursor:pointer;width:auto;font-weight:600;white-space:nowrap}
+.topics button{background:white}.topics button:hover,.topics button:focus{background:#e8f1e9}
+label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+textarea{display:block;resize:vertical}
+.primary{color:white;background:#214d3f;border:0;padding:13px 20px;font-size:15px}
+.primary:hover{background:#326853}.primary:disabled{opacity:.55}
+.primary span{font-size:20px;line-height:1}
+#ask button,#report button{margin-top:14px;width:100%}
+input{min-width:0}#code{text-transform:uppercase}
+.hint,#response,#result{padding:20px;margin-top:18px;border-radius:14px;background:#e7f0e6}
+.hint{font-size:15px;border:none}#result{background:#ebf8ce}
+#error{color:#ab3020}#error:empty{display:none}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.art{display:none}.card{padding:21px}.hero{margin:24px 0}.row button{padding:13px}}

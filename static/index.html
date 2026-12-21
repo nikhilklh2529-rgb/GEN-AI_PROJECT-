@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Desk | Student services</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/main.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <strong class="brand"><svg viewBox="0 0 40 40" width="36" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#243f38"/><path d="M7 17L20 10L33 17L20 24Z M12 22V28L20 32L28 28V22L20 26Z" fill="#ddf893"/></svg>Campus Desk</strong>
+  <span class="badge">Local demo</span>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><small>HOSTEL &amp; STUDENT SERVICES</small>
+<h1>How can we help?</h1>
+<p>Ask a question, report a problem or check a ticket.</p></div>
+<svg class="art" viewBox="0 0 350 155" aria-hidden="true">
+<circle cx="238" cy="72" r="63" fill="#dcf58b"/>
+<path d="M10 150L340 150M0 64H64M16 54H48M287 21H332" fill="none" stroke="#698880" stroke-width="2"/>
+<g fill="#558474" stroke="#23483d" stroke-width="2"><path d="M55 150V80H285V150Z"/><path fill="#fffbed" d="M115 150V58H225V150Z"/><path fill="#b9dac8" d="M100 58L170 21L240 58Z"/><path fill="#24483e" d="M153 150V127A17 17 0 0 1 187 127V150Z"/><circle cx="170" cy="81" r="13" fill="#fff"/><path d="M170 72V81L177 85" fill="none"/></g>
+<path stroke="#e9f4d0" stroke-width="14" stroke-dasharray="10 10" d="M70 101H110M70 126H110M240 101H280M240 126H280"/>
+<g fill="#2f6251"><rect x="30" y="81" width="34" height="59" rx="17"/><rect x="275" y="60" width="34" height="80" rx="17"/><rect x="304" y="103" width="26" height="37" rx="13"/></g>
+<path d="M47 150V103M292 150V82M317 150V116" stroke="#17382e" stroke-width="3"/>
+</svg></section>
+<div class="grid">
+<section class="card">
+<h2>Ask Campus Desk</h2>
+<p>Choose a topic or type your question below.</p>
+<div class="topics"><button>Wi-Fi issue</button><button>Mess timings</button><button>Room repairs</button><button>Leave</button></div>
+<form id="ask">
+<label for="question">Your question</label>
+<textarea required minlength="3" maxlength="500" id="question" placeholder="How do I report a broken fan?" rows="3"></textarea>
+<button class="primary">Get help <span>→</span></button>
+</form>
+<p id="error" role="alert"></p>
+<div id="response" hidden aria-live="polite">
+<small id="source"></small><p id="answer"></p>
+<form id="report">
+<label for="category">Complaint category</label>
+<select id="category"><option>Wi-Fi</option><option>Maintenance</option><option>Mess</option><option>Leave</option><option>Other</option></select>
+<label for="location">Hostel block and room</label>
+<input id="location" required minlength="3" maxlength="80" placeholder="Block A, Room 205">
+<button class="primary">Register complaint <span>→</span></button>
+</form>
+</div>
+</section>
+<aside>
+<section class="card">
+<h2>Track a ticket</h2><p>Enter the ID from your complaint.</p>
+<form id="track"><label for="code">Ticket ID</label><div class="row"><input id="code" placeholder="CD101" maxlength="14" required><button class="primary">Check status</button></div></form>
+<div id="result" aria-live="polite" hidden><small id="notice"></small><h2 id="ticket"></h2><p id="team"></p></div>
+</section>
+<section class="hint"><strong>About this demo</strong><p>Answers come from sample FAQs. Tickets stay on this computer. Use fictional room details.</p></section>
+</aside>
+</div>
+</main>
+</body></html>
